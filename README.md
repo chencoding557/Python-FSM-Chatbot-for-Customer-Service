@@ -1,4 +1,4 @@
-# Python Finite State Machine (FSM) Chatbot 🤖
+# Python Finite State Machine (FSM) Chatbot 
 
 A lightweight, state-driven customer service chatbot built in Python using Object-Oriented Programming and a Finite State Machine (FSM) architecture.
 
